@@ -4,6 +4,8 @@ A mobile-friendly web app for browsing and downloading games via magnet links. B
 
 ![Gauntlet](https://img.shields.io/badge/stack-React%20%2B%20Express%20%2B%20TypeScript-blue)
 
+![Gauntlet Screenshot](./screenshot.png)
+
 ---
 
 ## Features
